@@ -124,6 +124,18 @@ pandas 3.1.0). Nếu dùng phiên bản Python khác, có thể cần nới pin.
 | 4. Giao diện (PowerShell thứ hai) | `streamlit run streamlit_app.py` | http://localhost:8501 |
 | 5. Kiểm thử | `python -m pytest -q` | 90 test |
 
+### Chạy một chạm
+
+| Hệ điều hành | Cách chạy |
+|---|---|
+| Windows | Nháy đúp `run.bat` |
+| Linux/macOS | `./run.sh` |
+
+Script tự tạo `.venv` và cài thư viện ở lần chạy đầu, huấn luyện nếu thiếu
+`models/mental_health_model.joblib`, bật FastAPI (cổng 8000) và Streamlit (cổng 8501),
+rồi mở trình duyệt. Nhấn Ctrl+C để dừng cả hai dịch vụ. Có thể đổi cổng bằng biến môi
+trường `API_PORT`, `UI_PORT`; đặt `NO_BROWSER=1` để không tự mở trình duyệt.
+
 Biến môi trường: `MODEL_ARTIFACT_PATH` (đổi file mô hình cho API), `API_URL` (địa chỉ API cho Streamlit).
 
 ## REST API
